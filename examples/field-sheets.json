@@ -1,0 +1,1806 @@
+{
+  "fixtures": [
+    {
+      "id": "G001",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "Cedar Foxes",
+      "away": "Pine United",
+      "score": [
+        2,
+        0
+      ],
+      "at": "Sat 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Avery Chen",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 8:00 AM"
+    },
+    {
+      "id": "G005",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "Sound Wolves",
+      "away": "Fircrest FC",
+      "score": [
+        2,
+        1
+      ],
+      "at": "Sat 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Mateo Ruiz",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 8:00 AM"
+    },
+    {
+      "id": "G009",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Bridge FC",
+      "away": "Ridge Rovers",
+      "score": [
+        2,
+        1
+      ],
+      "at": "Sat 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Kay Patel",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 8:00 AM"
+    },
+    {
+      "id": "G013",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Cloudbreak",
+      "away": "Mt. Baker FC",
+      "score": [
+        3,
+        1
+      ],
+      "at": "Sat 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Jules Harris",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 8:00 AM"
+    },
+    {
+      "id": "G017",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Alpine FC",
+      "away": "Redwood SC",
+      "score": [
+        2,
+        1
+      ],
+      "at": "Sat 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Robin Kim",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 8:00 AM"
+    },
+    {
+      "id": "G021",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Greenlake SC",
+      "away": "Bayside FC",
+      "score": [
+        0,
+        2
+      ],
+      "at": "Sat 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Sofia Ramos",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 8:00 AM"
+    },
+    {
+      "id": "G010",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Juniper FC",
+      "away": "Saltwater SC",
+      "score": [
+        3,
+        2
+      ],
+      "at": "Sat 8:45 AM",
+      "end": "9:30 AM",
+      "ref": "Rene Silva",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 8:45 AM"
+    },
+    {
+      "id": "G002",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "Rain City",
+      "away": "Tidewater FC",
+      "score": [
+        2,
+        1
+      ],
+      "at": "Sat 8:45 AM",
+      "end": "9:30 AM",
+      "ref": "Jordan Bell",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 8:45 AM"
+    },
+    {
+      "id": "G006",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "Twin Peaks",
+      "away": "Alder Athletic",
+      "score": [
+        1,
+        1
+      ],
+      "at": "Sat 8:45 AM",
+      "end": "9:30 AM",
+      "ref": "Maya Costa",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 8:45 AM"
+    },
+    {
+      "id": "G018",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Forest United",
+      "away": "Pacific Rush",
+      "score": [
+        2,
+        2
+      ],
+      "at": "Sat 8:45 AM",
+      "end": "9:30 AM",
+      "ref": "Casey Moss",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 8:45 AM"
+    },
+    {
+      "id": "G022",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Cobalt City",
+      "away": "Timber Town",
+      "score": [
+        3,
+        3
+      ],
+      "at": "Sat 8:45 AM",
+      "end": "9:30 AM",
+      "ref": "Noor Khan",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 8:45 AM"
+    },
+    {
+      "id": "G014",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Forest Town",
+      "away": "Harbor Lions",
+      "score": [
+        3,
+        2
+      ],
+      "at": "Sat 8:45 AM",
+      "end": "9:30 AM",
+      "ref": "Sam Osei",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 8:45 AM"
+    },
+    {
+      "id": "G007",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "River Hawks",
+      "away": "Orca United",
+      "score": [
+        1,
+        2
+      ],
+      "at": "Sat 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Jamie Lee",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 9:30 AM"
+    },
+    {
+      "id": "G011",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Steelhead FC",
+      "away": "Willow SC",
+      "score": [
+        3,
+        3
+      ],
+      "at": "Sat 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Cam Nguyen",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 9:30 AM"
+    },
+    {
+      "id": "G003",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "Bay Rovers",
+      "away": "Summit FC",
+      "score": [
+        2,
+        2
+      ],
+      "at": "Sat 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Alex Okafor",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 9:30 AM"
+    },
+    {
+      "id": "G023",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Ballard Blue",
+      "away": "Seaport FC",
+      "score": [
+        0,
+        0
+      ],
+      "at": "Sat 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Robin Kim",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 9:30 AM"
+    },
+    {
+      "id": "G015",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Stonebridge",
+      "away": "Sound Rapids",
+      "score": [
+        3,
+        0
+      ],
+      "at": "Sat 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Iris Wells",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 9:30 AM"
+    },
+    {
+      "id": "G019",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Lakewood FC",
+      "away": "Stormbirds",
+      "score": [
+        3,
+        0
+      ],
+      "at": "Sat 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Jules Harris",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 9:30 AM"
+    },
+    {
+      "id": "G004",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "North Stars",
+      "away": "Cascade Blue",
+      "score": [
+        2,
+        3
+      ],
+      "at": "Sat 10:15 AM",
+      "end": "11:00 AM",
+      "ref": "Avery Chen",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 10:15 AM"
+    },
+    {
+      "id": "G008",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "Crown City",
+      "away": "Evergreen SC",
+      "score": [
+        1,
+        3
+      ],
+      "at": "Sat 10:15 AM",
+      "end": "11:00 AM",
+      "ref": "Mateo Ruiz",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 10:15 AM"
+    },
+    {
+      "id": "G012",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Quartz City",
+      "away": "Hilltop FC",
+      "score": [
+        3,
+        0
+      ],
+      "at": "Sat 10:15 AM",
+      "end": "11:00 AM",
+      "ref": "Kay Patel",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 10:15 AM"
+    },
+    {
+      "id": "G016",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Beacon Hill",
+      "away": "Westward FC",
+      "score": [
+        2,
+        0
+      ],
+      "at": "Sat 10:15 AM",
+      "end": "11:00 AM",
+      "ref": "Sofia Ramos",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 10:15 AM"
+    },
+    {
+      "id": "G020",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Rainier City",
+      "away": "Driftwood",
+      "score": [
+        0,
+        1
+      ],
+      "at": "Sat 10:15 AM",
+      "end": "11:00 AM",
+      "ref": "Sam Osei",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 10:15 AM"
+    },
+    {
+      "id": "G024",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Capital SC",
+      "away": "Oak Valley",
+      "score": [
+        0,
+        1
+      ],
+      "at": "Sat 10:15 AM",
+      "end": "11:00 AM",
+      "ref": "Casey Moss",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 10:15 AM"
+    },
+    {
+      "id": "G033",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Juniper FC",
+      "away": "Bridge FC",
+      "score": [
+        3,
+        2
+      ],
+      "at": "Sat 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Rene Silva",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 5:00 PM"
+    },
+    {
+      "id": "G025",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "Rain City",
+      "away": "Cedar Foxes",
+      "score": [
+        2,
+        1
+      ],
+      "at": "Sat 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Jordan Bell",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 5:00 PM"
+    },
+    {
+      "id": "G029",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "Twin Peaks",
+      "away": "Sound Wolves",
+      "score": [
+        0,
+        0
+      ],
+      "at": "Sat 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Maya Costa",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 5:00 PM"
+    },
+    {
+      "id": "G041",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Forest United",
+      "away": "Alpine FC",
+      "score": [
+        0,
+        3
+      ],
+      "at": "Sat 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Iris Wells",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 11:00 AM"
+    },
+    {
+      "id": "G045",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Cobalt City",
+      "away": "Greenlake SC",
+      "score": [
+        3,
+        3
+      ],
+      "at": "Sat 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Alex Okafor",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 11:00 AM"
+    },
+    {
+      "id": "G037",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Forest Town",
+      "away": "Cloudbreak",
+      "score": [
+        3,
+        2
+      ],
+      "at": "Sat 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Noor Khan",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 11:00 AM"
+    },
+    {
+      "id": "G030",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "Alder Athletic",
+      "away": "Fircrest FC",
+      "score": [
+        2,
+        3
+      ],
+      "at": "Sat 11:45 AM",
+      "end": "12:30 PM",
+      "ref": "Dana Ito",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 5:45 PM"
+    },
+    {
+      "id": "G034",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Saltwater SC",
+      "away": "Ridge Rovers",
+      "score": [
+        3,
+        0
+      ],
+      "at": "Sat 11:45 AM",
+      "end": "12:30 PM",
+      "ref": "Jamie Lee",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 5:45 PM"
+    },
+    {
+      "id": "G026",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "Tidewater FC",
+      "away": "Pine United",
+      "score": [
+        1,
+        2
+      ],
+      "at": "Sat 11:45 AM",
+      "end": "12:30 PM",
+      "ref": "Reed Jones",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 5:45 PM"
+    },
+    {
+      "id": "G046",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Timber Town",
+      "away": "Bayside FC",
+      "score": [
+        3,
+        0
+      ],
+      "at": "Sat 11:45 AM",
+      "end": "12:30 PM",
+      "ref": "Robin Kim",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 11:45 AM"
+    },
+    {
+      "id": "G038",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Harbor Lions",
+      "away": "Mt. Baker FC",
+      "score": [
+        2,
+        3
+      ],
+      "at": "Sat 11:45 AM",
+      "end": "12:30 PM",
+      "ref": "Cam Nguyen",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 11:45 AM"
+    },
+    {
+      "id": "G042",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Pacific Rush",
+      "away": "Redwood SC",
+      "score": [
+        0,
+        0
+      ],
+      "at": "Sat 11:45 AM",
+      "end": "12:30 PM",
+      "ref": "Jules Harris",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 11:45 AM"
+    },
+    {
+      "id": "G027",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "North Stars",
+      "away": "Bay Rovers",
+      "score": [
+        2,
+        3
+      ],
+      "at": "Sat 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Avery Chen",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 12:30 PM"
+    },
+    {
+      "id": "G031",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "Crown City",
+      "away": "River Hawks",
+      "score": [
+        3,
+        0
+      ],
+      "at": "Sat 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Mateo Ruiz",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 12:30 PM"
+    },
+    {
+      "id": "G035",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Quartz City",
+      "away": "Steelhead FC",
+      "score": [
+        3,
+        0
+      ],
+      "at": "Sat 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Kay Patel",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 12:30 PM"
+    },
+    {
+      "id": "G039",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Beacon Hill",
+      "away": "Stonebridge",
+      "score": [
+        1,
+        3
+      ],
+      "at": "Sat 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Sofia Ramos",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 12:30 PM"
+    },
+    {
+      "id": "G043",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Rainier City",
+      "away": "Lakewood FC",
+      "score": [
+        0,
+        1
+      ],
+      "at": "Sat 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Sam Osei",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 12:30 PM"
+    },
+    {
+      "id": "G047",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Capital SC",
+      "away": "Ballard Blue",
+      "score": [
+        0,
+        1
+      ],
+      "at": "Sat 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Casey Moss",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 12:30 PM"
+    },
+    {
+      "id": "G036",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Hilltop FC",
+      "away": "Willow SC",
+      "score": [
+        2,
+        1
+      ],
+      "at": "Sat 1:15 PM",
+      "end": "2:00 PM",
+      "ref": "Jordan Bell",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 1:15 PM"
+    },
+    {
+      "id": "G028",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "Cascade Blue",
+      "away": "Summit FC",
+      "score": [
+        1,
+        0
+      ],
+      "at": "Sat 1:15 PM",
+      "end": "2:00 PM",
+      "ref": "Reed Jones",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 1:15 PM"
+    },
+    {
+      "id": "G032",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "Evergreen SC",
+      "away": "Orca United",
+      "score": [
+        3,
+        1
+      ],
+      "at": "Sat 1:15 PM",
+      "end": "2:00 PM",
+      "ref": "Dana Ito",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 1:15 PM"
+    },
+    {
+      "id": "G044",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Driftwood",
+      "away": "Stormbirds",
+      "score": [
+        0,
+        3
+      ],
+      "at": "Sat 1:15 PM",
+      "end": "2:00 PM",
+      "ref": "Iris Wells",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 1:15 PM"
+    },
+    {
+      "id": "G048",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Oak Valley",
+      "away": "Seaport FC",
+      "score": [
+        3,
+        2
+      ],
+      "at": "Sat 1:15 PM",
+      "end": "2:00 PM",
+      "ref": "Alex Okafor",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 1:15 PM"
+    },
+    {
+      "id": "G040",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Westward FC",
+      "away": "Sound Rapids",
+      "score": [
+        3,
+        2
+      ],
+      "at": "Sat 1:15 PM",
+      "end": "2:00 PM",
+      "ref": "Noor Khan",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 1:15 PM"
+    },
+    {
+      "id": "G053",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "Sound Wolves",
+      "away": "Alder Athletic",
+      "score": [
+        1,
+        0
+      ],
+      "at": "Sat 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Rene Silva",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 2:00 PM"
+    },
+    {
+      "id": "G057",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Bridge FC",
+      "away": "Saltwater SC",
+      "score": [
+        0,
+        3
+      ],
+      "at": "Sat 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Jamie Lee",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 2:00 PM"
+    },
+    {
+      "id": "G049",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "Cedar Foxes",
+      "away": "Tidewater FC",
+      "score": [
+        2,
+        2
+      ],
+      "at": "Sat 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Maya Costa",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 2:00 PM"
+    },
+    {
+      "id": "G069",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Greenlake SC",
+      "away": "Timber Town",
+      "score": [
+        0,
+        0
+      ],
+      "at": "Sat 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Robin Kim",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 2:00 PM"
+    },
+    {
+      "id": "G061",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Cloudbreak",
+      "away": "Harbor Lions",
+      "score": [
+        1,
+        0
+      ],
+      "at": "Sat 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Cam Nguyen",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 2:00 PM"
+    },
+    {
+      "id": "G065",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Alpine FC",
+      "away": "Pacific Rush",
+      "score": [
+        1,
+        0
+      ],
+      "at": "Sat 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Jules Harris",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 2:00 PM"
+    },
+    {
+      "id": "G050",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "Pine United",
+      "away": "Rain City",
+      "score": [
+        3,
+        2
+      ],
+      "at": "Sat 2:45 PM",
+      "end": "3:30 PM",
+      "ref": "Reed Jones",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 2:45 PM"
+    },
+    {
+      "id": "G054",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "Fircrest FC",
+      "away": "Twin Peaks",
+      "score": [
+        2,
+        2
+      ],
+      "at": "Sat 2:45 PM",
+      "end": "3:30 PM",
+      "ref": "Dana Ito",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 2:45 PM"
+    },
+    {
+      "id": "G058",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Ridge Rovers",
+      "away": "Juniper FC",
+      "score": [
+        1,
+        1
+      ],
+      "at": "Sat 2:45 PM",
+      "end": "3:30 PM",
+      "ref": "Avery Chen",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 2:45 PM"
+    },
+    {
+      "id": "G062",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Mt. Baker FC",
+      "away": "Forest Town",
+      "score": [
+        0,
+        3
+      ],
+      "at": "Sat 2:45 PM",
+      "end": "3:30 PM",
+      "ref": "Sofia Ramos",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 2:45 PM"
+    },
+    {
+      "id": "G066",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Redwood SC",
+      "away": "Forest United",
+      "score": [
+        3,
+        3
+      ],
+      "at": "Sat 2:45 PM",
+      "end": "3:30 PM",
+      "ref": "Sam Osei",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 2:45 PM"
+    },
+    {
+      "id": "G070",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Bayside FC",
+      "away": "Cobalt City",
+      "score": [
+        1,
+        0
+      ],
+      "at": "Sat 2:45 PM",
+      "end": "3:30 PM",
+      "ref": "Casey Moss",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 2:45 PM"
+    },
+    {
+      "id": "G059",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Steelhead FC",
+      "away": "Hilltop FC",
+      "score": [
+        3,
+        1
+      ],
+      "at": "Sat 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Jordan Bell",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 3:30 PM"
+    },
+    {
+      "id": "G051",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "Bay Rovers",
+      "away": "Cascade Blue",
+      "score": [
+        0,
+        1
+      ],
+      "at": "Sat 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Mateo Ruiz",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 3:30 PM"
+    },
+    {
+      "id": "G055",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "River Hawks",
+      "away": "Evergreen SC",
+      "score": [
+        0,
+        1
+      ],
+      "at": "Sat 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Kay Patel",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 3:30 PM"
+    },
+    {
+      "id": "G067",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Lakewood FC",
+      "away": "Driftwood",
+      "score": [
+        1,
+        2
+      ],
+      "at": "Sat 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Iris Wells",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 3:30 PM"
+    },
+    {
+      "id": "G071",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Ballard Blue",
+      "away": "Oak Valley",
+      "score": [
+        2,
+        3
+      ],
+      "at": "Sat 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Alex Okafor",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 3:30 PM"
+    },
+    {
+      "id": "G063",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Stonebridge",
+      "away": "Westward FC",
+      "score": [
+        2,
+        3
+      ],
+      "at": "Sat 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Noor Khan",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 3:30 PM"
+    },
+    {
+      "id": "G056",
+      "stage": "Pool",
+      "division": "U11",
+      "home": "Orca United",
+      "away": "Crown City",
+      "score": [
+        3,
+        0
+      ],
+      "at": "Sat 4:15 PM",
+      "end": "5:00 PM",
+      "ref": "Rene Silva",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sat 4:15 PM"
+    },
+    {
+      "id": "G060",
+      "stage": "Pool",
+      "division": "U12",
+      "home": "Willow SC",
+      "away": "Quartz City",
+      "score": [
+        0,
+        1
+      ],
+      "at": "Sat 4:15 PM",
+      "end": "5:00 PM",
+      "ref": "Jamie Lee",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sat 4:15 PM"
+    },
+    {
+      "id": "G052",
+      "stage": "Pool",
+      "division": "U10",
+      "home": "Summit FC",
+      "away": "North Stars",
+      "score": [
+        3,
+        0
+      ],
+      "at": "Sat 4:15 PM",
+      "end": "5:00 PM",
+      "ref": "Maya Costa",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sat 4:15 PM"
+    },
+    {
+      "id": "G072",
+      "stage": "Pool",
+      "division": "U15",
+      "home": "Seaport FC",
+      "away": "Capital SC",
+      "score": [
+        1,
+        2
+      ],
+      "at": "Sat 4:15 PM",
+      "end": "5:00 PM",
+      "ref": "Dana Ito",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sat 4:15 PM"
+    },
+    {
+      "id": "G064",
+      "stage": "Pool",
+      "division": "U13",
+      "home": "Sound Rapids",
+      "away": "Beacon Hill",
+      "score": [
+        3,
+        1
+      ],
+      "at": "Sat 4:15 PM",
+      "end": "5:00 PM",
+      "ref": "Cam Nguyen",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sat 4:15 PM"
+    },
+    {
+      "id": "G068",
+      "stage": "Pool",
+      "division": "U14",
+      "home": "Stormbirds",
+      "away": "Rainier City",
+      "score": [
+        2,
+        0
+      ],
+      "at": "Sat 4:15 PM",
+      "end": "5:00 PM",
+      "ref": "Reed Jones",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sat 4:15 PM"
+    },
+    {
+      "id": "G073",
+      "stage": "Semifinal",
+      "division": "U10",
+      "home": "Pine United",
+      "away": "Summit FC",
+      "at": "Sun 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Avery Chen",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sun 8:00 AM"
+    },
+    {
+      "id": "G079",
+      "stage": "Semifinal",
+      "division": "U11",
+      "home": "Sound Wolves",
+      "away": "Orca United",
+      "at": "Sun 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Mateo Ruiz",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sun 8:00 AM"
+    },
+    {
+      "id": "G085",
+      "stage": "Semifinal",
+      "division": "U12",
+      "home": "Juniper FC",
+      "away": "Steelhead FC",
+      "at": "Sun 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Kay Patel",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sun 8:00 AM"
+    },
+    {
+      "id": "G091",
+      "stage": "Semifinal",
+      "division": "U13",
+      "home": "Forest Town",
+      "away": "Stonebridge",
+      "at": "Sun 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Jules Harris",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sun 8:00 AM"
+    },
+    {
+      "id": "G097",
+      "stage": "Semifinal",
+      "division": "U14",
+      "home": "Alpine FC",
+      "away": "Stormbirds",
+      "at": "Sun 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Robin Kim",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sun 8:00 AM"
+    },
+    {
+      "id": "G103",
+      "stage": "Semifinal",
+      "division": "U15",
+      "home": "Bayside FC",
+      "away": "Ballard Blue",
+      "at": "Sun 8:00 AM",
+      "end": "8:45 AM",
+      "ref": "Sofia Ramos",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sun 8:00 AM"
+    },
+    {
+      "id": "G086",
+      "stage": "Semifinal",
+      "division": "U12",
+      "home": "Quartz City",
+      "away": "Saltwater SC",
+      "at": "Sun 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Rene Silva",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sun 9:30 AM"
+    },
+    {
+      "id": "G074",
+      "stage": "Semifinal",
+      "division": "U10",
+      "home": "Cascade Blue",
+      "away": "Rain City",
+      "at": "Sun 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Jordan Bell",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sun 9:30 AM"
+    },
+    {
+      "id": "G080",
+      "stage": "Semifinal",
+      "division": "U11",
+      "home": "Evergreen SC",
+      "away": "Fircrest FC",
+      "at": "Sun 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Maya Costa",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sun 9:30 AM"
+    },
+    {
+      "id": "G098",
+      "stage": "Semifinal",
+      "division": "U14",
+      "home": "Lakewood FC",
+      "away": "Redwood SC",
+      "at": "Sun 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Casey Moss",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sun 9:30 AM"
+    },
+    {
+      "id": "G104",
+      "stage": "Semifinal",
+      "division": "U15",
+      "home": "Oak Valley",
+      "away": "Timber Town",
+      "at": "Sun 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Noor Khan",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sun 9:30 AM"
+    },
+    {
+      "id": "G092",
+      "stage": "Semifinal",
+      "division": "U13",
+      "home": "Westward FC",
+      "away": "Cloudbreak",
+      "at": "Sun 9:30 AM",
+      "end": "10:15 AM",
+      "ref": "Sam Osei",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sun 9:30 AM"
+    },
+    {
+      "id": "G081",
+      "stage": "Consolation semifinal",
+      "division": "U11",
+      "home": "Twin Peaks",
+      "away": "River Hawks",
+      "at": "Sun 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Jamie Lee",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sun 11:00 AM"
+    },
+    {
+      "id": "G087",
+      "stage": "Consolation semifinal",
+      "division": "U12",
+      "home": "Bridge FC",
+      "away": "Willow SC",
+      "at": "Sun 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Cam Nguyen",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sun 11:00 AM"
+    },
+    {
+      "id": "G075",
+      "stage": "Consolation semifinal",
+      "division": "U10",
+      "home": "Cedar Foxes",
+      "away": "North Stars",
+      "at": "Sun 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Alex Okafor",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sun 11:00 AM"
+    },
+    {
+      "id": "G105",
+      "stage": "Consolation semifinal",
+      "division": "U15",
+      "home": "Cobalt City",
+      "away": "Seaport FC",
+      "at": "Sun 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Robin Kim",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sun 11:00 AM"
+    },
+    {
+      "id": "G093",
+      "stage": "Consolation semifinal",
+      "division": "U13",
+      "home": "Mt. Baker FC",
+      "away": "Beacon Hill",
+      "at": "Sun 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Iris Wells",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sun 11:00 AM"
+    },
+    {
+      "id": "G099",
+      "stage": "Consolation semifinal",
+      "division": "U14",
+      "home": "Pacific Rush",
+      "away": "Rainier City",
+      "at": "Sun 11:00 AM",
+      "end": "11:45 AM",
+      "ref": "Jules Harris",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sun 11:00 AM"
+    },
+    {
+      "id": "G076",
+      "stage": "Consolation semifinal",
+      "division": "U10",
+      "home": "Bay Rovers",
+      "away": "Tidewater FC",
+      "at": "Sun 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Reed Jones",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sun 12:30 PM"
+    },
+    {
+      "id": "G082",
+      "stage": "Consolation semifinal",
+      "division": "U11",
+      "home": "Crown City",
+      "away": "Alder Athletic",
+      "at": "Sun 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Dana Ito",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sun 12:30 PM"
+    },
+    {
+      "id": "G088",
+      "stage": "Consolation semifinal",
+      "division": "U12",
+      "home": "Hilltop FC",
+      "away": "Ridge Rovers",
+      "at": "Sun 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Avery Chen",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sun 12:30 PM"
+    },
+    {
+      "id": "G094",
+      "stage": "Consolation semifinal",
+      "division": "U13",
+      "home": "Sound Rapids",
+      "away": "Harbor Lions",
+      "at": "Sun 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Sofia Ramos",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sun 12:30 PM"
+    },
+    {
+      "id": "G100",
+      "stage": "Consolation semifinal",
+      "division": "U14",
+      "home": "Driftwood",
+      "away": "Forest United",
+      "at": "Sun 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Sam Osei",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sun 12:30 PM"
+    },
+    {
+      "id": "G106",
+      "stage": "Consolation semifinal",
+      "division": "U15",
+      "home": "Capital SC",
+      "away": "Greenlake SC",
+      "at": "Sun 12:30 PM",
+      "end": "1:15 PM",
+      "ref": "Casey Moss",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sun 12:30 PM"
+    },
+    {
+      "id": "G089",
+      "stage": "Final",
+      "division": "U12",
+      "home": "Winner G085",
+      "away": "Winner G086",
+      "at": "Sun 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Jordan Bell",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sun 2:00 PM"
+    },
+    {
+      "id": "G077",
+      "stage": "Final",
+      "division": "U10",
+      "home": "Winner G073",
+      "away": "Winner G074",
+      "at": "Sun 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Mateo Ruiz",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sun 2:00 PM"
+    },
+    {
+      "id": "G083",
+      "stage": "Final",
+      "division": "U11",
+      "home": "Winner G079",
+      "away": "Winner G080",
+      "at": "Sun 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Kay Patel",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sun 2:00 PM"
+    },
+    {
+      "id": "G101",
+      "stage": "Final",
+      "division": "U14",
+      "home": "Winner G097",
+      "away": "Winner G098",
+      "at": "Sun 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Iris Wells",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sun 2:00 PM"
+    },
+    {
+      "id": "G107",
+      "stage": "Final",
+      "division": "U15",
+      "home": "Winner G103",
+      "away": "Winner G104",
+      "at": "Sun 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Maya Costa",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sun 2:00 PM"
+    },
+    {
+      "id": "G095",
+      "stage": "Final",
+      "division": "U13",
+      "home": "Winner G091",
+      "away": "Winner G092",
+      "at": "Sun 2:00 PM",
+      "end": "2:45 PM",
+      "ref": "Noor Khan",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sun 2:00 PM"
+    },
+    {
+      "id": "G084",
+      "stage": "Consolation final",
+      "division": "U11",
+      "home": "Winner G081",
+      "away": "Winner G082",
+      "at": "Sun 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Alex Okafor",
+      "venue": "Cedar Park",
+      "field": "Field 1",
+      "updated": "Sun 3:30 PM"
+    },
+    {
+      "id": "G090",
+      "stage": "Consolation final",
+      "division": "U12",
+      "home": "Winner G087",
+      "away": "Winner G088",
+      "at": "Sun 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Jamie Lee",
+      "venue": "Cedar Park",
+      "field": "Field 2",
+      "updated": "Sun 3:30 PM"
+    },
+    {
+      "id": "G078",
+      "stage": "Consolation final",
+      "division": "U10",
+      "home": "Winner G075",
+      "away": "Winner G076",
+      "at": "Sun 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Rene Silva",
+      "venue": "Cedar Park",
+      "field": "Field 3",
+      "updated": "Sun 3:30 PM"
+    },
+    {
+      "id": "G108",
+      "stage": "Consolation final",
+      "division": "U15",
+      "home": "Winner G105",
+      "away": "Winner G106",
+      "at": "Sun 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Dana Ito",
+      "venue": "Harbor Point",
+      "field": "Field 4",
+      "updated": "Sun 3:30 PM"
+    },
+    {
+      "id": "G096",
+      "stage": "Consolation final",
+      "division": "U13",
+      "home": "Winner G093",
+      "away": "Winner G094",
+      "at": "Sun 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Cam Nguyen",
+      "venue": "Harbor Point",
+      "field": "Field 5",
+      "updated": "Sun 3:30 PM"
+    },
+    {
+      "id": "G102",
+      "stage": "Consolation final",
+      "division": "U14",
+      "home": "Winner G099",
+      "away": "Winner G100",
+      "at": "Sun 3:30 PM",
+      "end": "4:15 PM",
+      "ref": "Reed Jones",
+      "venue": "Harbor Point",
+      "field": "Field 6",
+      "updated": "Sun 3:30 PM"
+    }
+  ],
+  "pools": [
+    [
+      {
+        "teamId": "T04",
+        "played": 3,
+        "wins": 2,
+        "draws": 0,
+        "losses": 1,
+        "gf": 5,
+        "ga": 5,
+        "points": 6,
+        "seed": 4,
+        "headToHead": 3,
+        "name": "Pine United"
+      },
+      {
+        "teamId": "T03",
+        "played": 3,
+        "wins": 2,
+        "draws": 0,
+        "losses": 1,
+        "gf": 6,
+        "ga": 5,
+        "points": 6,
+        "seed": 3,
+        "headToHead": 0,
+        "name": "Rain City"
+      },
+      {
+        "teamId": "T01",
+        "played": 3,
+        "wins": 1,
+        "draws": 1,
+        "losses": 1,
+        "gf": 5,
+        "ga": 4,
+        "points": 4,
+        "seed": 1,
+        "headToHead": 0,
+        "name": "Cedar Foxes"
+      },
+      {
+        "teamId": "T02",
+        "played": 3,
+        "wins": 0,
+        "draws": 1,
+        "losses": 2,
+        "gf": 4,
+        "ga": 6,
+        "points": 1,
+        "seed": 2,
+        "headToHead": 0,
+        "name": "Tidewater FC"
+      }
+    ],
+    [
+      {
+        "teamId": "T06",
+        "played": 3,
+        "wins": 3,
+        "draws": 0,
+        "losses": 0,
+        "gf": 5,
+        "ga": 2,
+        "points": 9,
+        "seed": 2,
+        "headToHead": 0,
+        "name": "Cascade Blue"
+      },
+      {
+        "teamId": "T08",
+        "played": 3,
+        "wins": 1,
+        "draws": 1,
+        "losses": 1,
+        "gf": 5,
+        "ga": 3,
+        "points": 4,
+        "seed": 4,
+        "headToHead": 1,
+        "name": "Summit FC"
+      },
+      {
+        "teamId": "T05",
+        "played": 3,
+        "wins": 1,
+        "draws": 1,
+        "losses": 1,
+        "gf": 5,
+        "ga": 5,
+        "points": 4,
+        "seed": 1,
+        "headToHead": 1,
+        "name": "Bay Rovers"
+      },
+      {
+        "teamId": "T07",
+        "played": 3,
+        "wins": 0,
+        "draws": 0,
+        "losses": 3,
+        "gf": 4,
+        "ga": 9,
+        "points": 0,
+        "seed": 3,
+        "headToHead": 0,
+        "name": "North Stars"
+      }
+    ]
+  ]
+}
